@@ -1,5 +1,3 @@
-Welcome to the Diet-Card-Slide wiki!
-
 **__Servo Motor 참고 사이트__**
 * [Basic Source code for SG-90](http://blog.naver.com/PostView.nhn?blogId=chandong83&logNo=220858569356&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
 
